@@ -1,0 +1,10 @@
+[project]
+name = "verifiers-event"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "flash-attn>=2.8.3",
+    "verifiers[all]>=0.1.3",
+]
